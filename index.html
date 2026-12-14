@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coopérative TOOG — Artisanat du Bois</title>
+    <meta name="description" content="Vitrine éditoriale de la coopérative TOOG, spécialisée dans l'artisanat du bois noble façonné à la main." />
+    <meta property="og:title" content="Coopérative TOOG — Artisanat du Bois" />
+    <meta property="og:description" content="Vitrine éditoriale de la coopérative TOOG, spécialisée dans l'artisanat du bois noble façonné à la main." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;500;600;700&family=Noto+Sans+Tifinagh&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ['"Playfair Display"', '"Amiri"', '"Noto Sans Tifinagh"', 'serif'],
+              sans: ['"Plus Jakarta Sans"', '"Cairo"', '"Noto Sans Tifinagh"', 'sans-serif'],
+            },
+            colors: {
+              nobel: {
+                gold: '#C5A059',
+                dark: '#1a1a1a',
+                cream: '#F9F8F4',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="/index.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
